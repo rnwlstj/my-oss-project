@@ -1,1 +1,1 @@
-print('Hello OSS')
+print('Hello Git')
